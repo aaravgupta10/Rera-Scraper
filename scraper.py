@@ -1,5 +1,3 @@
-#username = PD129446
-#password = VXTY23CU
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.common.by import By
@@ -9,8 +7,9 @@ import pandas as pd
 import time
 import csv
 
-USERNAME = "PD129446"
-PASSWORD = "VXTY23CU"
+#for security reasons, I have used sample username and password.
+USERNAME = "12345"
+PASSWORD = "12345" 
 
 options = Options()
 options.add_argument("--headless=new") 
@@ -80,4 +79,5 @@ while True:
         break
 
 driver.quit()
+
 print(f"Scraping finished. Data is safe in {filename}")
